@@ -1,0 +1,21 @@
+.sidebar-section {
+    min-height: 0;
+    overflow-y: auto;
+}
+
+.sidebar-item {
+    cursor: pointer;
+}
+
+.sidebar-item-title {
+    flex: 1;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.delete-btn {
+    border: none;
+    background: none;
+    color: #a4a0b6;
+}
